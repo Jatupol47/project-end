@@ -14,7 +14,14 @@
 
 ---
 
-## 📊 แผนผังความสัมพันธ์การทำงาน (Architecture Flow)
+## �️ การอัปเดตล่าสุด
+
+*   ปรับปรุงฟอร์มบริจาคใน `app/components/SectionDonate.vue` ให้แสดงกล่องขอใบกำกับภาษีเฉพาะเมื่อผู้ใช้เลือกตัวเลือกแรกจาก `pageData.purposes` เท่านั้น
+*   รีเซ็ตข้อมูลใบกำกับภาษี (`taxId`, `address`, `requestTaxInvoice`) อัตโนมัติเมื่อผู้ใช้เลือกตัวเลือกอื่น
+
+---
+
+## �📊 แผนผังความสัมพันธ์การทำงาน (Architecture Flow)
 
 แผนผังแสดงการไหลของข้อมูล (Data Flow) ตั้งแต่หน้าบ้าน (Frontend) ไปถึงหลังบ้าน (Backend Server API) จนถึงฐานข้อมูล (Database/Supabase):
 
